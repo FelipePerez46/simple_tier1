@@ -91,7 +91,7 @@ public class TierUpgradeMenu extends AbstractContainerMenu {
                 && inputs.getItem(SLOT_LAPIS).is(Items.LAPIS_LAZULI)
                 && inputs.getItem(SLOT_REDSTONE).is(Items.REDSTONE)
                 && !inputs.getItem(SLOT_MATERIAL).isEmpty()
-                && in.isValidRepairItem(inputs.getItem(SLOT_MATERIAL))) {
+                && in.getItem().isValidRepairItem(in, inputs.getItem(SLOT_MATERIAL))) {
             TierLogic.ensureRolled(in, player.getRandom());
             out = in.copy();
             if (!TierLogic.upgrade(out)) out = ItemStack.EMPTY; // já é Ultimate (ou sem categoria)
