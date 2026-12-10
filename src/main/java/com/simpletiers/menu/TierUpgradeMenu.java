@@ -51,7 +51,7 @@ public class TierUpgradeMenu extends AbstractContainerMenu {
         addSlot(new Slot(inputs, SLOT_MATERIAL, 30, 35) {
             @Override public boolean mayPlace(ItemStack stack) {
                 ItemStack target = inputs.getItem(SLOT_ITEM);
-                return !target.isEmpty() && target.isValidRepairItem(stack);
+               return !target.isEmpty() && target.getItem().isValidRepairItem(target, stack);
             }
         });
         addSlot(new Slot(inputs, SLOT_AMETHYST, 52, 35) {
