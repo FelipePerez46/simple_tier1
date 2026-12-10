@@ -1,0 +1,26 @@
+modLoader = "javafml"
+loaderVersion = "[1,)"
+license = "MIT"
+
+[[mods]]
+modId = "simpletiers"
+version = "0.1.0"
+displayName = "Simple Tiers"
+description = '''
+Ferramentas e armaduras ganham uma categoria de qualidade, de Super Poop a Ultimate.
+Todos os atributos sobem ou descem juntos.
+'''
+
+[[dependencies.simpletiers]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1.0,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.simpletiers]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1]"
+ordering = "NONE"
+side = "BOTH"
