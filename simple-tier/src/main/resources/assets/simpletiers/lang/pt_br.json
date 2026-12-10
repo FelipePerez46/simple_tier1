@@ -1,0 +1,15 @@
+{
+  "tier.simpletiers.label": "Qualidade: %s (%s)",
+  "tier.simpletiers.super_poop": "Super Poop",
+  "tier.simpletiers.very_poor": "Very Poor",
+  "tier.simpletiers.poor": "Poor",
+  "tier.simpletiers.weak": "Weak",
+  "tier.simpletiers.dull": "Dull",
+  "tier.simpletiers.normal": "Normal",
+  "tier.simpletiers.good": "Good",
+  "tier.simpletiers.rare": "Rare",
+  "tier.simpletiers.epic": "Epic",
+  "tier.simpletiers.legendary": "Legendary",
+  "tier.simpletiers.ultimate": "Ultimate",
+  "block.simpletiers.tier_upgrade_table": "Tier Upgrade Table"
+}
